@@ -2,6 +2,10 @@
 
 Este repositorio contiene el desarrollo de la **Prueba SQL** en **PostgreSQL**. El objetivo principal es diseñar modelos relacionales (`N:N` y `1:N`), aplicar claves primarias y foráneas, ejecutar consultas con `JOIN` y funciones de agregado (`COUNT`), validar restricciones (`ON DELETE CASCADE`, `CHECK`, `UNIQUE`) y documentar cada requerimiento con su evidencia.
 
+## 📺 Link video 
+
+https://youtu.be/SK6NHC24rbM
+
 ## 🛠️ Tecnologías Utilizadas
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=417598) ![psql / pgAdmin](https://img.shields.io/badge/psql%20%2F%20pgAdmin-1E293B?style=flat-square&logo=postgresql&logoColor=417598) ![Git & GitHub](https://img.shields.io/badge/Git%20%26%20GitHub-1E293B?style=flat-square&logo=github&logoColor=white)
@@ -49,7 +53,7 @@ CREATE TABLE peliculas_tags (
 +-----------------------+          +---------------------------+          +-----------------------+
 |       peliculas       |          |      peliculas_tags       |          |         tags          |
 +-----------------------+          +---------------------------+          +-----------------------+
-| PK | id     | SERIAL  |1       N | PK,FK | pelicula_id | INT | N       1| PK | id  | SERIAL    |
+| PK | id     | SERIAL  |N       N | PK,FK | pelicula_id | INT | N       N| PK | id  | SERIAL    |
 |    | nombre | VARCHAR |<-------->| PK,FK | tag_id      | INT |<-------->|    | tag | VARCHAR(32)|
 |    | año   | INTEGER  |          +---------------------------+          +-----------------------+
 +-----------------------+
