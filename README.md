@@ -198,6 +198,8 @@ ALTER TABLE usuarios
 <img width="275" height="140" alt="image" src="https://github.com/user-attachments/assets/a4720ef5-bdb7-4f79-92fc-cdb3a0ad581a" />
 <br>
 
+---
+
 # 🙋‍♂️ Autor
 © 2026. Kevin Alcaino. Todos los derechos reservados.
 
